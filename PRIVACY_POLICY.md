@@ -1,6 +1,6 @@
 # Privacy Policy for SpendFlow
 
-*Last updated: November 13, 2026*
+*Last updated: December 27, 2026*
 
 Welcome to **SpendFlow** (referred to as "we", "our", or "the application"), developed by **FVision**. We are committed to protecting your privacy with the highest industry standards. This Privacy Policy explains our practices regarding your information when you use our mobile application.
 
@@ -13,7 +13,7 @@ SpendFlow is designed from the ground up to be an **entirely offline, local-firs
 * **Zero Internet Access:** The application **does not declare or use the `android.permission.INTERNET` permission** (and explicitly strips any transitive network permissions at compile time). It is technically and physically impossible for the app to transmit, send, or upload any of your information to external servers, cloud databases, or third-party networks.
 * **No Account Required:** You do not need to register, create an account, provide an email address, or log in with any social or financial credentials.
 * **No Telemetry or Tracking:** SpendFlow contains no analytics SDKs, advertising frameworks, or crash-reporting services that send data off-device.
-* **Optional In-App Purchases (Google Play Billing):** In-app purchases, including the optional one-time Lifetime Pro Pass and voluntary Patron Packs, are processed exclusively by the official Google Play Store application on your device via local system IPC (`com.android.vending.BILLING`). We never access, process, or store any credit card or billing details. During any trial period, no payment details are ever requested or recorded.
+* **Optional In-App Purchases (Google Play Billing):** SpendFlow is 100% free forever with all features unlocked and no trial limits. Optional voluntary Supporter Packs (`tip_coffee`, `tip_lunch`, `tip_patron`) are processed exclusively by the official Google Play Store application on your device via local system IPC (`com.android.vending.BILLING`). Donations unlock no extra features and we never access, process, or store any credit card or billing details.
 
 ---
 
